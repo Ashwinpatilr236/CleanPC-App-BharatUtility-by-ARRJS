@@ -5,7 +5,7 @@
   <p>A safety-first Windows 11 / 10 PC Cleaner, Storage Analyzer, Hardware Diagnostics &amp; Security Suite built for the <strong>BharatUtility</strong> ecosystem by <strong>ARRJS</strong>.</p>
   <p>
     <a href="https://github.com/Ashwinpatilr236/CleanPC-App-BharatUtility-by-ARRJS/releases/latest"><strong>Download Windows Installer &amp; Portable (.exe)</strong></a> •
-    <a href="docs/index.html">Product Page</a>
+    <a href="https://ashwinpatilr236.github.io/CleanPC-App-BharatUtility-by-ARRJS/">Product Page</a>
   </p>
 </div>
 
