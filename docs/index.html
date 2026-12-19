@@ -67,6 +67,10 @@
     }
     .card h3 { margin-top: 0; color: #22d3ee; font-size: 1.05rem; }
     .card p { font-size: 0.9rem; color: #cbd5e1; margin-bottom: 0; }
+    .shot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 18px; margin-bottom: 28px; }
+    .shot-card { background: rgba(17,24,39,0.62); border: 1px solid rgba(148,163,184,0.14); border-radius: 16px; padding: 14px; }
+    .shot-card img { width: 100%; border-radius: 10px; display: block; border: 1px solid rgba(148,163,184,0.12); }
+    .shot-card span { display: block; margin-top: 10px; font-size: 0.85rem; color: #cbd5e1; font-weight: 600; }
     .footer { text-align: center; font-size: 0.85rem; color: #94a3b8; padding-top: 16px; border-top: 1px solid rgba(148,163,184,0.14); }
   </style>
 </head>
@@ -74,11 +78,11 @@
   <div class="wrap">
     <div class="nav">
       <div class="brand">
-        <img src="../public/assets/logo/cleanpc-icon.png" alt="CleanPC" />
+        <img src="./assets/cleanpc-icon.png" alt="CleanPC" />
         <span>CleanPC App • BharatUtility</span>
       </div>
       <div class="brand">
-        <img src="../public/assets/logo/logo.svg" alt="ARRJS" style="height: 24px;" />
+        <img src="./assets/logo.svg" alt="ARRJS" style="height: 24px;" />
       </div>
     </div>
 
@@ -93,7 +97,7 @@
           <a class="btn-outline" href="https://github.com/Ashwinpatilr236/CleanPC-App-BharatUtility-by-ARRJS">View on GitHub</a>
         </div>
       </div>
-      <img src="../public/assets/logo/cleanpc-icon.png" alt="CleanPC Emblem" style="width: 112px; height: 112px;" />
+      <img src="./assets/cleanpc-icon.png" alt="CleanPC Emblem" style="width: 112px; height: 112px;" />
     </div>
 
     <div class="grid">
@@ -112,6 +116,25 @@
       <div class="card">
         <h3>Apps, Diagnostics &amp; Security</h3>
         <p>Visual App Gallery with multi-select uninstall, human-friendly CHKDSK/SFC/DISM diagnostics, Defender &amp; Firewall monitoring, and Event Viewer.</p>
+      </div>
+    </div>
+
+    <div class="shot-grid">
+      <div class="shot-card">
+        <img src="./screenshots/dashboard-dark.jpg" alt="System Dashboard Dark Theme" />
+        <span>System Dashboard (Dark Theme)</span>
+      </div>
+      <div class="shot-card">
+        <img src="./screenshots/pc-info.jpg" alt="PC Information Center" />
+        <span>PC Information Center (CPU-Z Style)</span>
+      </div>
+      <div class="shot-card">
+        <img src="./screenshots/cleanup-center.jpg" alt="Windows Cleanup Center" />
+        <span>Windows Cleanup Center (Light Theme)</span>
+      </div>
+      <div class="shot-card">
+        <img src="./screenshots/hardware-monitor.jpg" alt="Live Hardware Monitor" />
+        <span>Live Hardware Monitor &amp; RAM Optimizer</span>
       </div>
     </div>
 

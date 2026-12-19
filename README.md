@@ -42,6 +42,18 @@
 
 ---
 
+## Screenshots
+
+| System Dashboard (Dark Theme) | PC Information Center (CPU-Z Style) |
+| :---: | :---: |
+| ![System Dashboard](docs/screenshots/dashboard-dark.jpg) | ![PC Information Center](docs/screenshots/pc-info.jpg) |
+
+| Windows Cleanup Center (Light Theme) | Live Hardware Monitor |
+| :---: | :---: |
+| ![Windows Cleanup Center](docs/screenshots/cleanup-center.jpg) | ![Live Hardware Monitor](docs/screenshots/hardware-monitor.jpg) |
+
+---
+
 ## Download & Installation
 1. Visit the [**Latest Release**](https://github.com/Ashwinpatilr236/CleanPC-App-BharatUtility-by-ARRJS/releases/latest).
 2. Download either:
