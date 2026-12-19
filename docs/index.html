@@ -3,18 +3,87 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CleanPC App – BharatUtility by ARRJS</title>
+  <title>CleanPC App – Free Windows 11/10 PC Cleaner, Storage Analyzer &amp; Hardware Monitor | BharatUtility by ARRJS</title>
+  <meta name="description" content="Download CleanPC App by BharatUtility (ARRJS) — a free, 100% local, ad-free Windows 11 &amp; Windows 10 PC cleaner, C: drive storage analyzer, SHA-256 duplicate file finder, RAM optimizer, CPU-Z hardware center, and system health suite." />
+  <meta name="keywords" content="CleanPC App, Windows 11 PC cleaner, free PC cleaner Windows 10, storage analyzer Windows, duplicate file finder SHA-256, RAM optimizer Windows, CPU-Z alternative, BharatUtility, ARRJS, disk cleanup utility" />
+  <meta name="author" content="ARRJS – BharatUtility" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://ashwinpatilr236.github.io/CleanPC-App-BharatUtility-by-ARRJS/" />
+  <link rel="icon" type="image/png" href="./assets/cleanpc-icon.png" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CleanPC App – BharatUtility by ARRJS" />
+  <meta property="og:title" content="CleanPC App – Free Windows 11/10 PC Cleaner &amp; System Health Suite" />
+  <meta property="og:description" content="Clean Smarter. Run Better. Recover disk space, find SHA-256 duplicates, optimize RAM, and monitor Windows PC health 100% locally with zero ads." />
+  <meta property="og:url" content="https://ashwinpatilr236.github.io/CleanPC-App-BharatUtility-by-ARRJS/" />
+  <meta property="og:image" content="https://ashwinpatilr236.github.io/CleanPC-App-BharatUtility-by-ARRJS/screenshots/dashboard-dark.jpg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="CleanPC App – Free Windows 11/10 PC Cleaner &amp; Storage Analyzer" />
+  <meta name="twitter:description" content="100% local, ad-free Windows PC cleaner, SHA-256 duplicate finder, RAM optimizer, and hardware diagnostics by BharatUtility (ARRJS)." />
+  <meta name="twitter:image" content="https://ashwinpatilr236.github.io/CleanPC-App-BharatUtility-by-ARRJS/screenshots/dashboard-dark.jpg" />
+
+  <!-- Structured Data: SoftwareApplication + FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "CleanPC App – BharatUtility by ARRJS",
+        "operatingSystem": "Windows 11, Windows 10 (64-bit)",
+        "applicationCategory": "UtilitiesApplication",
+        "softwareVersion": "1.0.0",
+        "description": "Free, local-first Windows PC cleaner, storage analyzer, SHA-256 duplicate file finder, RAM optimizer, CPU-Z-style hardware monitor, and system diagnostics suite.",
+        "downloadUrl": "https://github.com/Ashwinpatilr236/CleanPC-App-BharatUtility-by-ARRJS/releases/latest",
+        "url": "https://ashwinpatilr236.github.io/CleanPC-App-BharatUtility-by-ARRJS/",
+        "image": "https://ashwinpatilr236.github.io/CleanPC-App-BharatUtility-by-ARRJS/screenshots/dashboard-dark.jpg",
+        "author": {
+          "@type": "Organization",
+          "name": "ARRJS – BharatUtility"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is CleanPC App free and safe for Windows 11 and Windows 10?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. CleanPC App is free, open-source, and strictly protects System32, WinSxS, Windows Defender, and personal user folders like Documents, Pictures, and Videos. Eligible items are moved to the Windows Recycle Bin."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does CleanPC App upload my files or require an account?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. CleanPC App runs 100% locally on your Windows PC with zero user account requirement, zero telemetry, zero cloud uploads, and zero advertisements."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
   <style>
-    :root {
-      color-scheme: dark;
-    }
+    :root { color-scheme: dark; }
     body {
       font-family: 'Segoe UI Variable', 'Segoe UI', system-ui, sans-serif;
       background: #090d16;
       background-image: radial-gradient(circle at 15% 10%, rgba(56,189,248,0.12), transparent 38%), radial-gradient(circle at 85% 85%, rgba(6,182,212,0.09), transparent 40%);
       color: #f1f5f9;
       margin: 0;
-      padding: 48px 20px;
+      padding: 40px 20px;
       line-height: 1.6;
     }
     .wrap { max-width: 1020px; margin: 0 auto; }
@@ -35,7 +104,8 @@
       gap: 24px;
     }
     .hero-left { max-width: 620px; }
-    h1 { margin: 0 0 8px; font-size: 2.1rem; color: #38bdf8; }
+    h1 { margin: 0 0 8px; font-size: 2.05rem; color: #38bdf8; }
+    h2 { font-size: 1.35rem; color: #e2e8f0; margin: 0 0 14px; }
     .tagline { font-size: 1.05rem; color: #cbd5e1; margin-bottom: 22px; }
     .actions { display: flex; flex-wrap: wrap; gap: 12px; }
     .btn {
@@ -71,81 +141,97 @@
     .shot-card { background: rgba(17,24,39,0.62); border: 1px solid rgba(148,163,184,0.14); border-radius: 16px; padding: 14px; }
     .shot-card img { width: 100%; border-radius: 10px; display: block; border: 1px solid rgba(148,163,184,0.12); }
     .shot-card span { display: block; margin-top: 10px; font-size: 0.85rem; color: #cbd5e1; font-weight: 600; }
+    .faq { margin-bottom: 28px; }
+    .faq-item { background: rgba(17,24,39,0.62); border: 1px solid rgba(148,163,184,0.14); border-radius: 14px; padding: 16px 20px; margin-bottom: 12px; }
+    .faq-item strong { color: #38bdf8; display: block; margin-bottom: 4px; }
+    .faq-item p { margin: 0; font-size: 0.9rem; color: #cbd5e1; }
     .footer { text-align: center; font-size: 0.85rem; color: #94a3b8; padding-top: 16px; border-top: 1px solid rgba(148,163,184,0.14); }
   </style>
 </head>
 <body>
   <div class="wrap">
-    <div class="nav">
+    <header class="nav">
       <div class="brand">
-        <img src="./assets/cleanpc-icon.png" alt="CleanPC" />
+        <img src="./assets/cleanpc-icon.png" alt="CleanPC App Logo" />
         <span>CleanPC App • BharatUtility</span>
       </div>
       <div class="brand">
-        <img src="./assets/logo.svg" alt="ARRJS" style="height: 24px;" />
+        <img src="./assets/logo.svg" alt="ARRJS Logo" style="height: 24px;" />
       </div>
-    </div>
+    </header>
 
-    <div class="hero">
-      <div class="hero-left">
-        <h1>CleanPC App – BharatUtility by ARRJS</h1>
-        <p class="tagline">
-          <strong>Clean Smarter. Run Better.</strong> — Safety-first Windows 11 &amp; 10 PC Cleaner, Storage Analyzer, CPU-Z Hardware Center, RAM Optimizer &amp; Security Monitor.
-        </p>
-        <div class="actions">
-          <a class="btn" href="https://github.com/Ashwinpatilr236/CleanPC-App-BharatUtility-by-ARRJS/releases/latest">Download for Windows (x64)</a>
-          <a class="btn-outline" href="https://github.com/Ashwinpatilr236/CleanPC-App-BharatUtility-by-ARRJS">View on GitHub</a>
+    <main>
+      <section class="hero">
+        <div class="hero-left">
+          <h1>CleanPC App – BharatUtility by ARRJS</h1>
+          <p class="tagline">
+            <strong>Clean Smarter. Run Better.</strong> — Free, local-first Windows 11 &amp; Windows 10 PC Cleaner, Storage Analyzer, SHA-256 Duplicate Finder, RAM Optimizer &amp; System Health Suite.
+          </p>
+          <div class="actions">
+            <a class="btn" href="https://github.com/Ashwinpatilr236/CleanPC-App-BharatUtility-by-ARRJS/releases/latest">Download for Windows (x64)</a>
+            <a class="btn-outline" href="https://github.com/Ashwinpatilr236/CleanPC-App-BharatUtility-by-ARRJS">View on GitHub</a>
+          </div>
         </div>
-      </div>
-      <img src="./assets/cleanpc-icon.png" alt="CleanPC Emblem" style="width: 112px; height: 112px;" />
-    </div>
+        <img src="./assets/cleanpc-icon.png" alt="CleanPC App Windows Icon" style="width: 112px; height: 112px;" />
+      </section>
 
-    <div class="grid">
-      <div class="card">
-        <h3>Smart PC Scanner &amp; Cleanup</h3>
-        <p>Scans all C: user profiles, Windows Temp, browser caches, thumbnails, crash dumps, and non-system leftover app folders with Recycle Bin safety.</p>
-      </div>
-      <div class="card">
-        <h3>Storage Analyzer &amp; SHA-256 Duplicates</h3>
-        <p>Interactive folder treemap, largest files finder, and exact SHA-256 duplicate detection with image previews and 1-copy retention.</p>
-      </div>
-      <div class="card">
-        <h3>CPU-Z Hardware &amp; RAM Optimizer</h3>
-        <p>Full CPU, Motherboard, BIOS/UEFI, SPD Memory, GPU &amp; Storage specs plus live hardware graphs and 1-click RAM usage reduction.</p>
-      </div>
-      <div class="card">
-        <h3>Apps, Diagnostics &amp; Security</h3>
-        <p>Visual App Gallery with multi-select uninstall, human-friendly CHKDSK/SFC/DISM diagnostics, Defender &amp; Firewall monitoring, and Event Viewer.</p>
-      </div>
-    </div>
+      <section class="grid" aria-label="Core Features">
+        <article class="card">
+          <h3>Smart PC Scanner &amp; Cleanup</h3>
+          <p>Scans all C: user profiles, Windows Temp, browser caches, thumbnails, crash dumps, and non-system leftover app folders with Recycle Bin safety.</p>
+        </article>
+        <article class="card">
+          <h3>Storage Analyzer &amp; SHA-256 Duplicates</h3>
+          <p>Interactive folder treemap, largest files finder, and exact SHA-256 duplicate detection with image previews and 1-copy retention.</p>
+        </article>
+        <article class="card">
+          <h3>CPU-Z Hardware &amp; RAM Optimizer</h3>
+          <p>Full CPU, Motherboard, BIOS/UEFI, SPD Memory, GPU &amp; Storage specs plus live hardware graphs and 1-click RAM usage reduction.</p>
+        </article>
+        <article class="card">
+          <h3>Apps, Diagnostics &amp; Security</h3>
+          <p>Visual App Gallery with multi-select uninstall, human-friendly CHKDSK/SFC/DISM diagnostics, Defender &amp; Firewall monitoring, and Event Viewer.</p>
+        </article>
+      </section>
 
-    <div class="shot-grid">
-      <div class="shot-card">
-        <img src="./screenshots/dashboard-dark.jpg" alt="System Dashboard Dark Theme" />
-        <span>System Dashboard (Dark Theme)</span>
-      </div>
-      <div class="shot-card">
-        <img src="./screenshots/pc-info.jpg" alt="PC Information Center" />
-        <span>PC Information Center (CPU-Z Style)</span>
-      </div>
-      <div class="shot-card">
-        <img src="./screenshots/cleanup-center.jpg" alt="Windows Cleanup Center" />
-        <span>Windows Cleanup Center (Light Theme)</span>
-      </div>
-      <div class="shot-card">
-        <img src="./screenshots/hardware-monitor.jpg" alt="Live Hardware Monitor" />
-        <span>Live Hardware Monitor &amp; RAM Optimizer</span>
-      </div>
-    </div>
+      <section aria-label="Application Screenshots">
+        <h2>Real Windows 11 Screenshots</h2>
+        <div class="shot-grid">
+          <div class="shot-card">
+            <img src="./screenshots/dashboard-dark.jpg" alt="CleanPC App System Dashboard Dark Theme on Windows 11" loading="lazy" />
+            <span>System Dashboard (Dark Theme)</span>
+          </div>
+          <div class="shot-card">
+            <img src="./screenshots/pc-info.jpg" alt="CleanPC App CPU-Z Style PC Information Center" loading="lazy" />
+            <span>PC Information Center (CPU-Z Style)</span>
+          </div>
+          <div class="shot-card">
+            <img src="./screenshots/cleanup-center.jpg" alt="CleanPC App Windows Cleanup Center Light Theme" loading="lazy" />
+            <span>Windows Cleanup Center (Light Theme)</span>
+          </div>
+          <div class="shot-card">
+            <img src="./screenshots/hardware-monitor.jpg" alt="CleanPC App Live Hardware Monitor and RAM Optimizer" loading="lazy" />
+            <span>Live Hardware Monitor &amp; RAM Optimizer</span>
+          </div>
+        </div>
+      </section>
 
-    <div class="card" style="margin-bottom: 28px;">
-      <h3>Part of the BharatUtility Ecosystem by ARRJS</h3>
-      <p>CleanPC App is 100% local-first: zero cloud uploads, zero telemetry, zero ads, and strict protection for Windows system files and personal user folders. Built for Windows 11 &amp; Windows 10 (64-bit).</p>
-    </div>
+      <section class="faq" aria-label="Frequently Asked Questions">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-item">
+          <strong>Is CleanPC App free and safe for Windows 11 and Windows 10?</strong>
+          <p>Yes. CleanPC App is free, open-source, and strictly protects System32, WinSxS, Windows Defender, and personal user folders. Eligible items are moved safely to the Windows Recycle Bin.</p>
+        </div>
+        <div class="faq-item">
+          <strong>Does CleanPC App upload my files or show ads?</strong>
+          <p>No. Everything runs 100% locally on your Windows PC — zero user accounts, zero cloud uploads, zero telemetry, and zero ads.</p>
+        </div>
+      </section>
+    </main>
 
-    <div class="footer">
-      CleanPC App v1.0.0 • BharatUtility by ARRJS • Open-source release on GitHub
-    </div>
+    <footer class="footer">
+      CleanPC App v1.0.0 • BharatUtility by ARRJS • Built for Windows 11 &amp; Windows 10 (64-bit)
+    </footer>
   </div>
 </body>
 </html>

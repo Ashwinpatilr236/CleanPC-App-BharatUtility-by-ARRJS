@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ashwinpatilr236.github.io/CleanPC-App-BharatUtility-by-ARRJS/sitemap.xml
