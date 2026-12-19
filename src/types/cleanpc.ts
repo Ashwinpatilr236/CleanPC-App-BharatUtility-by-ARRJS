@@ -505,13 +505,6 @@ export interface PrivacySettingStatus {
   settingsUri: string;
 }
 
-export interface RestorePointItem {
-  sequenceNumber: number;
-  description: string;
-  creationTime: string;
-  restorePointType: string;
-}
-
 export interface WindowsChangeEvent {
   id: string;
   timestamp: string;

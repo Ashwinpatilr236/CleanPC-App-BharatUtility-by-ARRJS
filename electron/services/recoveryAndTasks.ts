@@ -4,11 +4,9 @@ import fs from 'node:fs';
 import path from 'node:path';
 import type {
   CustomStartupTask,
-  RestorePointItem,
   ScheduledScanConfig,
   WindowsChangeEvent,
 } from '../../src/types/cleanpc';
-import { runPowerShell } from './safety';
 
 const BLOCKED_CMD_PATTERNS = [/format\s+/i, /del\s+\/f/i, /rm\s+-rf/i, /reg\s+delete/i, /bcdedit/i];
 
@@ -129,62 +127,5 @@ export class CustomTasksAndSchedulesStore {
     const list = [ev, ...this.getChanges()].slice(0, 100);
     fs.writeFileSync(this.changesPath, JSON.stringify(list, null, 2), 'utf-8');
     return list;
-  }
-}
-
-export async function getRestorePoints(): Promise<{
-  protectionEnabled: boolean;
-  points: RestorePointItem[];
-}> {
-  const script = `
-$points = @()
-$enabled = $false
-try {
-  $rp = Get-ComputerRestorePoint -ErrorAction Stop
-  $enabled = $true
-  foreach ($p in $rp) {
-    $points += [PSCustomObject]@{
-      sequenceNumber = [int]$p.SequenceNumber
-      description = $p.Description
-      creationTime = $p.ConvertToDateTime($p.CreationTime).ToString("o")
-      restorePointType = [string]$p.RestorePointType
-    }
-  }
-} catch {
-  # Check if SystemRestore service/registry is enabled
-  try {
-    $sr = (Get-ItemProperty "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\SystemRestore" -Name RPSessionInterval -ErrorAction SilentlyContinue).RPSessionInterval
-    $enabled = ($sr -gt 0)
-  } catch {}
-}
-[PSCustomObject]@{ protectionEnabled = $enabled; points = $points } | ConvertTo-Json -Depth 4 -Compress
-`;
-  try {
-    const out = await runPowerShell(script, 15000);
-    if (out) {
-      const p = JSON.parse(out);
-      const list = Array.isArray(p.points) ? p.points : p.points ? [p.points] : [];
-      return {
-        protectionEnabled: Boolean(p.protectionEnabled),
-        points: list,
-      };
-    }
-  } catch {}
-  return { protectionEnabled: false, points: [] };
-}
-
-export async function createRestorePoint(
-  description: string
-): Promise<{ ok: boolean; message: string }> {
-  const safe = description.replace(/'/g, "''").slice(0, 120);
-  const script = `Checkpoint-Computer -Description '${safe}' -RestorePointType 'MODIFY_SETTINGS' -ErrorAction Stop`;
-  try {
-    await runPowerShell(script, 60000);
-    return { ok: true, message: 'System Restore Point created and verified.' };
-  } catch (err) {
-    return {
-      ok: false,
-      message: err instanceof Error ? err.message : String(err),
-    };
   }
 }
