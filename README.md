@@ -42,11 +42,13 @@
 
 ---
 
-## Development & Build
-```powershell
-npm install
-npm run typecheck
-npm run build
-npm run electron:build
-```
-The Windows Setup Installer (`CleanPC-App-BharatUtility-1.0.0-Setup-x64.exe`) and Portable executable (`CleanPC-App-BharatUtility-1.0.0-Portable-x64.exe`) are generated in `release/`.
+## Download & Installation
+1. Visit the [**Latest Release**](https://github.com/Ashwinpatilr236/CleanPC-App-BharatUtility-by-ARRJS/releases/latest).
+2. Download either:
+   - **`CleanPC-App-BharatUtility-1.0.0-Setup-x64.exe`** — Standard Windows Installer (Start Menu & Desktop shortcuts).
+   - **`CleanPC-App-BharatUtility-1.0.0-Portable-x64.exe`** — Run directly without installation.
+
+### System Requirements
+- **OS**: Windows 11 (recommended) or Windows 10 (64-bit)
+- **RAM**: 4 GB minimum
+- **Storage**: 150 MB free disk space
