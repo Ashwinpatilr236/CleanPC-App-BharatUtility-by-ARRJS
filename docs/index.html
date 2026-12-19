@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CleanPC App – BharatUtility by ARRJS</title>
+  <style>
+    :root {
+      color-scheme: dark;
+    }
+    body {
+      font-family: 'Segoe UI Variable', 'Segoe UI', system-ui, sans-serif;
+      background: #090d16;
+      background-image: radial-gradient(circle at 15% 10%, rgba(56,189,248,0.12), transparent 38%), radial-gradient(circle at 85% 85%, rgba(6,182,212,0.09), transparent 40%);
+      color: #f1f5f9;
+      margin: 0;
+      padding: 48px 20px;
+      line-height: 1.6;
+    }
+    .wrap { max-width: 1020px; margin: 0 auto; }
+    .nav { display: flex; align-items: center; justify-content: space-between; margin-bottom: 28px; }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 1.05rem; }
+    .brand img { height: 34px; width: auto; }
+    .hero {
+      background: rgba(17,24,39,0.68);
+      backdrop-filter: blur(18px);
+      border: 1px solid rgba(148,163,184,0.16);
+      border-radius: 22px;
+      padding: 36px;
+      margin-bottom: 28px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .hero-left { max-width: 620px; }
+    h1 { margin: 0 0 8px; font-size: 2.1rem; color: #38bdf8; }
+    .tagline { font-size: 1.05rem; color: #cbd5e1; margin-bottom: 22px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-block;
+      padding: 12px 22px;
+      border-radius: 12px;
+      background: linear-gradient(90deg, #0ea5e9, #06b6d4);
+      color: #fff;
+      font-weight: 600;
+      text-decoration: none;
+      font-size: 0.92rem;
+    }
+    .btn-outline {
+      display: inline-block;
+      padding: 12px 20px;
+      border-radius: 12px;
+      border: 1px solid rgba(148,163,184,0.28);
+      color: #e2e8f0;
+      font-weight: 600;
+      text-decoration: none;
+      font-size: 0.92rem;
+    }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; margin-bottom: 28px; }
+    .card {
+      background: rgba(17,24,39,0.62);
+      border: 1px solid rgba(148,163,184,0.14);
+      border-radius: 16px;
+      padding: 20px;
+    }
+    .card h3 { margin-top: 0; color: #22d3ee; font-size: 1.05rem; }
+    .card p { font-size: 0.9rem; color: #cbd5e1; margin-bottom: 0; }
+    .footer { text-align: center; font-size: 0.85rem; color: #94a3b8; padding-top: 16px; border-top: 1px solid rgba(148,163,184,0.14); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="nav">
+      <div class="brand">
+        <img src="../public/assets/logo/cleanpc-icon.png" alt="CleanPC" />
+        <span>CleanPC App • BharatUtility</span>
+      </div>
+      <div class="brand">
+        <img src="../public/assets/logo/logo.svg" alt="ARRJS" style="height: 24px;" />
+      </div>
+    </div>
+
+    <div class="hero">
+      <div class="hero-left">
+        <h1>CleanPC App – BharatUtility by ARRJS</h1>
+        <p class="tagline">
+          <strong>Clean Smarter. Run Better.</strong> — Safety-first Windows 11 &amp; 10 PC Cleaner, Storage Analyzer, CPU-Z Hardware Center, RAM Optimizer &amp; Security Monitor.
+        </p>
+        <div class="actions">
+          <a class="btn" href="https://github.com/Ashwinpatilr236/CleanPC-App-BharatUtility-by-ARRJS/releases/latest">Download for Windows (x64)</a>
+          <a class="btn-outline" href="https://github.com/Ashwinpatilr236/CleanPC-App-BharatUtility-by-ARRJS">View on GitHub</a>
+        </div>
+      </div>
+      <img src="../public/assets/logo/cleanpc-icon.png" alt="CleanPC Emblem" style="width: 112px; height: 112px;" />
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Smart PC Scanner &amp; Cleanup</h3>
+        <p>Scans all C: user profiles, Windows Temp, browser caches, thumbnails, crash dumps, and non-system leftover app folders with Recycle Bin safety.</p>
+      </div>
+      <div class="card">
+        <h3>Storage Analyzer &amp; SHA-256 Duplicates</h3>
+        <p>Interactive folder treemap, largest files finder, and exact SHA-256 duplicate detection with image previews and 1-copy retention.</p>
+      </div>
+      <div class="card">
+        <h3>CPU-Z Hardware &amp; RAM Optimizer</h3>
+        <p>Full CPU, Motherboard, BIOS/UEFI, SPD Memory, GPU &amp; Storage specs plus live hardware graphs and 1-click RAM usage reduction.</p>
+      </div>
+      <div class="card">
+        <h3>Apps, Diagnostics &amp; Security</h3>
+        <p>Visual App Gallery with multi-select uninstall, human-friendly CHKDSK/SFC/DISM diagnostics, Defender &amp; Firewall monitoring, and Event Viewer.</p>
+      </div>
+    </div>
+
+    <div class="card" style="margin-bottom: 28px;">
+      <h3>Part of the BharatUtility Ecosystem by ARRJS</h3>
+      <p>CleanPC App is 100% local-first: zero cloud uploads, zero telemetry, zero ads, and strict protection for Windows system files and personal user folders. Built for Windows 11 &amp; Windows 10 (64-bit).</p>
+    </div>
+
+    <div class="footer">
+      CleanPC App v1.0.0 • BharatUtility by ARRJS • Open-source release on GitHub
+    </div>
+  </div>
+</body>
+</html>

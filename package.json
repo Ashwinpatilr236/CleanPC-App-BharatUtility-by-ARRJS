@@ -1,0 +1,77 @@
+{
+  "name": "cleanpc-app",
+  "version": "1.0.0",
+  "description": "CleanPC App – BharatUtility by ARRJS | Clean Smarter. Run Better.",
+  "author": "ARRJS (BharatUtility)",
+  "license": "MIT",
+  "main": "dist-electron/electron/main.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build && tsc -p tsconfig.electron.json",
+    "electron:dev": "concurrently -k \"vite\" \"wait-on http://localhost:5173 && tsc -p tsconfig.electron.json && electron .\"",
+    "electron:build": "npm run build && electron-builder --win",
+    "typecheck": "tsc --noEmit && tsc -p tsconfig.electron.json --noEmit"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.0",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.4.0",
+    "concurrently": "^9.1.2",
+    "electron": "^35.0.0",
+    "electron-builder": "^25.1.8",
+    "rcedit": "^5.0.2",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.8.0",
+    "wait-on": "^8.0.3"
+  },
+  "build": {
+    "appId": "com.arrjs.bharatutility.cleanpc",
+    "productName": "CleanPC App",
+    "afterPack": "scripts/afterPack.js",
+    "copyright": "Copyright © 2026 ARRJS – BharatUtility",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "dist-electron/**/*",
+      "assets/**/*"
+    ],
+    "win": {
+      "signAndEditExecutable": false,
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "assets/icon.ico"
+    },
+    "nsis": {
+      "artifactName": "CleanPC-App-BharatUtility-${version}-Setup-${arch}.${ext}",
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "CleanPC App"
+    },
+    "portable": {
+      "artifactName": "CleanPC-App-BharatUtility-${version}-Portable-${arch}.${ext}"
+    }
+  }
+}
